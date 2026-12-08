@@ -1,0 +1,7 @@
+{:system
+ {
+  :tutorial.print/hello {:name [:tutorial.print/name-giver :name/world]}
+
+  [:tutorial.print/name-giver :name/world]
+  {:name "World"}
+  }}
